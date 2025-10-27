@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5757fe66658484fb9b24bdde5109bf, type: 3}
+  m_Name: Logbook 0
+  m_EditorClassIdentifier: 
+  actions:
+  - rid: 3779284382038360077
+  - rid: 3779284401750278144
+  - rid: 3779284401750278145
+  - rid: 3779284401750278147
+  - rid: 3779284401750278148
+  - rid: 3779284401750278150
+  - rid: 3779284401750278151
+  - rid: 3779284471014490114
+  - rid: 3779284471014490112
+  - rid: 3779284401750278153
+  references:
+    version: 2
+    RefIds:
+    - rid: 3779284382038360077
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: "We have landed on Aeolia, home to Aeolus, god of the winds. The isle
+          is a defensive masterpiece surrounded by walls of unbreakable bronze and
+          sheer cliffs that extend from sea to sky.  It\u2019s been a hard journey
+          since leaving Troy, with three encounters along the way. First, we raided
+          the land of the Cicones and took a great store of their treasure which
+          I divided between the men.  There and then I told the men we should leave,
+          taking our plunder and sailing away across the wine-dark sea. But they
+          refused, instead staying the night to drink and feast to their hearts\u2019
+          content.  A more fearsome army of Cicones arrived in the morning and only
+          after a pitched battle, losing many men, did we manage to flee on our ships.  "
+        curChar: 717
+    - rid: 3779284401750278144
+      type: {class: Logbook/AwaitNextButtonLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        clearText: 1
+        buttonText: Next
+    - rid: 3779284401750278145
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: "After nine days, nine nights of violent north winds of the cloud-gathering
+          Zeus himself, we encountered the island of the Lotus Eaters. Those who
+          resisted the temptation to eat the honey-sweet fruit of the lotus returned
+          to the ship safely. But for those who ate the lotus, all desire to return
+          home evaporated. All they wanted to do was stay on the island and eat lotus
+          in ignorant bliss. Even so, I dragged them, weeping, back to the ship,
+          bound them to the benches, and sailed off. The lotus promised a perfect
+          life, one of eternal joy and happiness, one without struggle or hardship.
+          But what is life without hardship? With no hardship there is no achievement,
+          no joy in overcoming obstacles.\r"
+        curChar: 537
+    - rid: 3779284401750278147
+      type: {class: Logbook/AwaitNextButtonLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        clearText: 1
+        buttonText: Next
+    - rid: 3779284401750278148
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: "Thence we sailed on, next stopping at the land of the mighty Cyclops.
+          Who were the strangers that lived here? Hospitable people, god-fearing
+          men? Savages? A small crew and I landed on the island to investigate. We
+          encountered the cyclops Polyphemus, son of Poseidon. He was not hospitable,
+          as I had hoped. He trapped us in his cave with a huge boulder, bigger than
+          a hundred men could carry, and proceeded to eat my men. But his brute strength
+          was no match for my ingenuity! I fed him wine, the finest we had, and once
+          he had drunk it all up, I told him my name was \u201CNobody.\u201D Then,
+          we started to execute our plan. We sharpened an olivewood stake, and once
+          the cyclops had fallen asleep, plunged it into his eye. He let out a roar,
+          loud enough for the other cyclopses to hear."
+        curChar: 526
+    - rid: 3779284401750278150
+      type: {class: Logbook/AwaitNextButtonLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        clearText: 1
+        buttonText: Next
+    - rid: 3779284401750278151
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: 'But when they came to ask him who had hurt him, he said Nobody hurt
+          him! The other cyclopses ignored him, believing he was sick, and told him
+          to pray to Poseidon.  The plan had worked! We escaped by holding on to
+          the underside of his lambs, so he could not find us. Once we got back to
+          the ships, we quickly sailed away. I decided to taunt him as we did so.
+          I yelled to him that he had been rightfully punished by Zeus.  Polyphemus
+          tried to sink our ship with a boulder, but he missed. As a final parting
+          word, I told him my true name, Odysseus. He recognized it and said a prophet
+          many years ago told him he would be blinded by someone named Odysseus. '
+        curChar: 413
+    - rid: 3779284401750278153
+      type: {class: Logbook/LoadSceneLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        sceneIndex: 2
+        buttonLabel: Embark
+    - rid: 3779284471014490112
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: But now it is time to depart back to Ithaca. As a parting gift, Aeolus
+          has bound the blustering winds that howl from every quarter into a sack
+          crafted from the skin of a full-grown ox.  Aeolus then set the west wind
+          free to blow us on our way home.  With the wind from a god at our back,
+          we should have a speedy return.
+        curChar: 0
+    - rid: 3779284471014490114
+      type: {class: Logbook/AwaitNextButtonLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        clearText: 1
+        buttonText: Next

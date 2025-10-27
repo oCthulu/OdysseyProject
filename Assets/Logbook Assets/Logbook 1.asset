@@ -1,0 +1,59 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5757fe66658484fb9b24bdde5109bf, type: 3}
+  m_Name: Logbook 1
+  m_EditorClassIdentifier: 
+  actions:
+  - rid: 3779284382038360078
+  - rid: 3779284471014490116
+  - rid: 3779284471014490117
+  - rid: 3779284449578450944
+  references:
+    version: 2
+    RefIds:
+    - rid: 3779284382038360078
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: 'Nine days, nine nights I stayed awake, not yielding the ropes to my
+          crew who I did not fully trust to make good use of the winds. I could see
+          the shores of Ithaca at last rising above the horizon. We were so close,
+          close enough to see my comrades tending to the beacon fires on the cliffs
+          above the shoreline. But then upon me came a deep sleep from my exhaustion.
+          My crew doubted my honesty and believed the sack of blustering winds was
+          one of silver and gold. They truly believed I was hiding a fortune from
+          them! As I slept, they opened the sack and released the captured winds. '
+        curChar: 582
+    - rid: 3779284449578450944
+      type: {class: Logbook/LoadSceneLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        sceneIndex: 3
+        buttonLabel: Embark
+    - rid: 3779284471014490116
+      type: {class: Logbook/AwaitNextButtonLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        clearText: 1
+        buttonText: Next
+    - rid: 3779284471014490117
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: "The storm-winds leapt forth and quickly blew our struggling ships
+          away from the coast of our homeland.  We could have tried to paddle back
+          to Ithaca, but it would have been futile\u2013the winds were too strong.
+          A lesser man might consider casting himself into the wine dark sea! But
+          not me, I am not a lesser man. All we can hope to do is avoid wrecking
+          the ships as we are blown back towards Aeolus. Hopefully he will take pity
+          on us. "
+        curChar: 432

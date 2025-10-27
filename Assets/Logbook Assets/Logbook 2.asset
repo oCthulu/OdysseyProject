@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5757fe66658484fb9b24bdde5109bf, type: 3}
+  m_Name: Logbook 2
+  m_EditorClassIdentifier: 
+  actions:
+  - rid: 3779284382038360078
+  - rid: 3779284382038360081
+  - rid: 3779284382038360082
+  - rid: 3779284382038360084
+  references:
+    version: 2
+    RefIds:
+    - rid: 3779284382038360078
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: We landed again on Aeolia, however Aeoleus refused to be as hospitable
+          this time. He stated that our unfortunate journey was proof the gods hated
+          me, and as such, refused to help. Without the help of the winds, it will
+          be a far more difficult journey home to Ithaca.  Six whole days, six nights
+          we rowed across the wine-dark sea to the island of the giant Laestrygonians.
+          We landed our ships and were welcomed by the giants into their palace.
+          I hoped these people would show us some hospitality, but it seems the gods
+          have fated us to catastrophe yet again. The Laestrygonians began to eat
+          my men!
+        curChar: 597
+    - rid: 3779284382038360081
+      type: {class: Logbook/AwaitNextButtonLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        clearText: 1
+        buttonText: Next
+    - rid: 3779284382038360082
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: Few of us survived, and those who did, only narrowly escaped with their
+          lives. Only one ship remained, the rest smashed by boulders.  Unfortunately,
+          the winds will force us to sail the ship out through a narrow channel,
+          with Laestrygonians on either side. We will need to dodge their boulders
+          in our ship if we wish to emerge as anything more than a pile of driftwood.
+        curChar: 368
+    - rid: 3779284382038360084
+      type: {class: Logbook/LoadSceneLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        sceneIndex: 4
+        buttonLabel: Embark

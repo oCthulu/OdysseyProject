@@ -1,0 +1,36 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 3c5757fe66658484fb9b24bdde5109bf, type: 3}
+  m_Name: Logbook 3
+  m_EditorClassIdentifier: 
+  actions:
+  - rid: 3779284382038360078
+  - rid: 3779284471014490120
+  references:
+    version: 2
+    RefIds:
+    - rid: 3779284382038360078
+      type: {class: Logbook/TextLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        text: The crew churned the water white and narrowly escaped the island. From
+          the channel we sailed glad to escape with our lives, but grieving for our
+          lost comrades. From here we keep sailing on course. I have heard the witch
+          Circe, queen of Aeaea resides in these parts of the wine-dark sea. Hopefully
+          the gods do not fix our paths to cross as we sail home!
+        curChar: 0
+    - rid: 3779284471014490120
+      type: {class: Logbook/LoadSceneLogbookAction, ns: , asm: Assembly-CSharp}
+      data:
+        editorExpanded: 1
+        sceneIndex: 0
+        buttonLabel: Go to menu

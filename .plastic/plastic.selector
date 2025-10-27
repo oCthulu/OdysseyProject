@@ -1,0 +1,4 @@
+repository "OdysseyProject@oCthulu@cloud"
+  path "/"
+    br "/main"
+    co "/main"
