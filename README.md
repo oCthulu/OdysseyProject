@@ -1,0 +1,2 @@
+# Odyssey Project
+This is a project I made for my English class. It is a simple game based on Homer's *The Odyssey* in which players play Odysseus dodging obstacles as he sails home from the Trojan War. The project was created in Unity using C#, and is designed to illustrate how *The Odyssey* can be reimagined with contemporary media. 
